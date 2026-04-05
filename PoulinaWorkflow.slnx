@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PoulinaWorkflow.Api/PoulinaWorkflow.Api.csproj" />
+  <Project Path="PoulinaWorkflow.Application/PoulinaWorkflow.Application.csproj" />
+  <Project Path="PoulinaWorkflow.Domain/PoulinaWorkflow.Domain.csproj" />
+  <Project Path="PoulinaWorkflow.Infrastructure/PoulinaWorkflow.Infrastructure.csproj" />
+</Solution>
